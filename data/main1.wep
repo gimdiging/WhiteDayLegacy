@@ -2747,7 +2747,7 @@
 	*Rot 0.0 180.0 0.0
 	*Scale 1.00
 	*FlagShow 1
-	*VisGroup -1
+	*VisGroup 10
 	*BlockWay 0
 }
 
@@ -7143,7 +7143,7 @@
 	*Rot 0.0 180.0 0.0
 	*Scale 1.00
 	*FlagShow 1
-	*VisGroup -1
+	*VisGroup 23
 	*BlockWay 0
 }
 
@@ -11007,7 +11007,7 @@
 	*Rot 0.0 180.0 0.0
 	*Scale 1.00
 	*FlagShow 1
-	*VisGroup -1
+	*VisGroup 9
 	*BlockWay 0
 }
 
@@ -11346,7 +11346,7 @@
 	*Rot 0.0 180.0 0.0
 	*Scale 1.00
 	*FlagShow 1
-	*VisGroup -1
+	*VisGroup 5
 	*BlockWay 0
 }
 
@@ -12302,7 +12302,7 @@
 	*Rot 0.0 180.0 0.0
 	*Scale 1.00
 	*FlagShow 1
-	*VisGroup -1
+	*VisGroup 20
 	*BlockWay 0
 }
 
@@ -14564,7 +14564,7 @@
 	*Rot 0.0 180.0 -5.0
 	*Scale 1.00
 	*FlagShow 1
-	*VisGroup -1
+	*VisGroup 19
 	*BlockWay 0
 }
 
@@ -19462,7 +19462,7 @@
 	*Rot 0.0 180.0 0.0
 	*Scale 1.00
 	*FlagShow 1
-	*VisGroup -1
+	*VisGroup 19
 	*BlockWay 0
 }
 
